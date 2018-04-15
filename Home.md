@@ -1,4 +1,94 @@
 #jDHTUQ for peer-to-peer DHT networking
 
-##Change log
-[Change Log](ChangeLog) 
+jDHTUQ is a peer-to-peer DHT system based on Chord algorithm, but built to generalize the implementation of peer-to-peer DHT systems. It have two fundamental services, put and get of a resource.
+
+**jDHTUQ is using:**
+
+- Reusable api for lookup and storage
+- One implementation of Chord algorithm
+- One implementation of a resources management (DHash)
+- Spring Boot Starters for easy setup
+- Independent communication module configurable
+- Peer to peer communication simulation using a data structure
+- Peer to peer network communication using sockets
+
+This project is conformed by a communication module, storage services api, lookup services api and two implementations, Chord like lookup service and DHash like storage service.
+
+The communication module is designed to be customizable and reusable. It have two general implementations, communication on a data structure (exist graphics user interface where you see how the algorithm lookup and transfers) and on a network.
+
+Storage services api and lookup services api defines all services necessary for implementation of resources management and overlays network (like Chord, Kademlia, Pastry, Biseroy, etc).
+
+Chord layer is an implementation of overlay network and exposes all services from lookup services api. DHash layer is an implementation of resources management and exposes all services from storage services api. This is made to be loosely coupled. For example, it is possible to implement any overlay network that implements the lookup services api and use the same layer of
+resources management.
+
+## Running jDHTUQ
+You can download any of the versions and run with a double click or with java - jar
+
+The node created will save the resouces in the build/dhash path.
+
+## Peer to Peer simulation interface
+The data structure GUI is composed by two main components, routing and storage, and hashing utilities.
+
+### Routing and storage
+![](imgs/20180415-164058.png)
+
+### Specifing length key
+The length key is the hashing length in BITS. Represents the size of fingers table (for lookup service Chord) and therefore impact of stabilization time of network.
+
+To configure the length key, use the spinner in Hashing Configurations(brown color).
+
+**Note: **For hashing we use SHA-1. If length key is lower than 160 bits, THERE IS NOT guaranteed that all hashings generated will be unique.
+
+### Creating nodes
+There are three ways to create nodes: **Create Node**, **Create N Nodes** and **Create F Nodes**. This operations are in Nodes Manager (green color).
+
+**Create Node** creates a node with the specified name. If there is not name specified, the node name is generated automatically lik an incremental numbere. If you want, you can simulate the behavior in the peer to peer network communicacion using as name the internet address.
+
+**Create N Node** creates a determinate nodes number. Must set a number greater that 0.
+
+**Create F Node** creates a determinate number of nodes based on a text file with nodes names separated by ENTER.
+
+All nodes created are shown like list in Nodes Manager (green color) linking node hashing and name, also it is showing in Ring Panel (blue color) like a point in circle with node number . The list is ordered by hashing.
+
+![](imgs/20180415-165048.png)
+
+You can select any node in Ring Panel (blue color) or in Nodes Manager
+(green color). In Hashing Configurations (brown color) shows the
+hashing (green color) of selected node. You can configure how many digits displayed using spinner (next of hashing).
+
+### Deleting nodes
+For deleting nodes, you can select any and click in Delete Node in the Nodes Manager (green color).
+
+### Putting resources
+For putting a resource, select the button Put in the Services Panel (red color). It displays a file chooser, select the file to put and select Put. In the Ring Panel is displayed in green color the routing jumps for lookup and blue color the resource transfer.
+
+![](imgs/20180415-165509.png)
+
+![](imgs/20180415-165529.png)
+
+The resources are stored in build/dhash/node_name. In this folder, you must find in root all resources put that will correspond to the node. To see this folder, selects the node and click in open button.
+
+### Getting resources
+For getting resource, select button Get in the Services Panel (red color). It
+displays a dialog, sets resource name (file name, sensitive case) and select Get. In the Ring Panel is displayed in red color the routing jumps for lookup and blue color the resource transfer.
+
+![](imgs/20180415-165808.png)
+
+![](imgs/20180415-165824.png)
+
+The resources obtained from get are stored into build/dhash/node_name/gets.
+
+### Hashing utilities
+To see hashing utilities ,select the arrow or drag the part referred of color red, must sees like:
+
+![](imgs/20180415-170050.png)
+
+![](imgs/20180415-170109.png)
+
+You can generate hashing in 3 ways:
+- Generate Hashing: Generates hashing from a String sets in the input.
+- Select a File: Generates hashing of file name.
+- Select a Folder: Generates hashing from a folder. Finds all files into this folder and generates hashing of file name.
+
+![](imgs/20180415-170240.png)
+
