@@ -1,5 +1,3 @@
-#jDHTUQ for peer-to-peer DHT networking
-
 jDHTUQ is a peer-to-peer DHT system based on Chord algorithm, but built to generalize the implementation of peer-to-peer DHT systems. It have two fundamental services, put and get of a resource.
 
 **jDHTUQ is using:**
