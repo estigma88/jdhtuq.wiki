@@ -92,3 +92,11 @@ You can generate hashing in 3 ways:
 
 ![](imgs/20180415-170240.png)
 
+##Peer to peer standalone network interface
+
+The network GUI is like show in Figure 8. This works in the same form like data structure GUI. The only difference is the exit button, this button is used for exit the node correctly.
+
+**Note**: You MUST used the exit button when you wants that the node exit correctly.
+
+![](imgs/20180418-220845.png)
+
