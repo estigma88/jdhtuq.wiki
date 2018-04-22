@@ -113,10 +113,21 @@ The network GUI is like show in Figure 8. This works in the same form like data 
 
 ## Integration tests
 We created some integration tests using Cucumber to demonstrate the behavior of the network in a real close scenario.
-## Integration tests for data structure peer to peer simulation
+### Integration tests for data structure peer to peer simulation
 To run these integration tests you should do the following:
 * Clone the repository
 * Run `gradlew :it:data-structure-it:ittest`
 
 You can find the features - gherkin scenarios [here](https://github.com/estigma88/jdhtuq/tree/master/it/data-structure-it/src/ittest/resources/features)
+
+### Integration tests for socket - network peer to peer simulation
+These integrations tests require the following setup in your machine:
+* Docker
+* Docker compose
+
+To run these integration tests you should do the following:
+* Clone the repository
+* Run `gradlew :it:socket-it:ittest` with the same use you can access docker process
+
+You can find the features - gherkin scenarios [here](https://github.com/estigma88/jdhtuq/tree/master/it/socket-it/src/ittest/resources/features)
 
