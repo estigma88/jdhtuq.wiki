@@ -108,7 +108,7 @@ You can generate hashing in 3 ways:
 
 ## Peer to peer standalone network interface
 
-The network GUI is like show in Figure 8. This works in the same form like data structure GUI. The only difference is the exit button, this button is used for exit the node correctly.
+This works in the same way as data structure GUI. The only difference is the exit button, this button is used for exit the node correctly. Besides, this uses the local machine name to create the p2p node. You cannot start more than one standalone network node by machine (you will get network ports conflics)
 
 **Note**: You MUST used the exit button when you wants that the node exit correctly.
 
