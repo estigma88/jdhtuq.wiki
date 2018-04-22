@@ -13,7 +13,7 @@
 * Creating full unit testing for Dhash and Chord implementations
 * Creating Spring Boot Starters for Dhash and Chord
 * Creating Spring Boot Starters for Communication with Sockets and Data Structure
-* Creating integration test for data structure simulation and network nodes* 
+* Creating integration test for data structure simulation and network nodes
 
 ## v1.5.0
 * Refactoring to use Gradle
