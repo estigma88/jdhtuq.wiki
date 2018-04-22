@@ -36,8 +36,7 @@ resources management.
    
 
 ## Running jDHTUQ
-You can download any of the versions and run with a double click or with java - jar
-
+You can download any of the versions and run with a double click or with `java -jar` command
 The node created will save the resouces in the build/dhash path.
 
 ## Peer to peer simulation interface
