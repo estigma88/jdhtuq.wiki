@@ -30,6 +30,9 @@ resources management.
    1. [Getting resources](#getting-resources)
    1. [Hashing utilities](#hashing-utilities)
 1. [Peer to peer standalone network interface](#peer-to-peer-standalone-network-interface)
+1. [Integration tests](#integration-tests)
+1. [Integration tests for data structure peer to peer simulation](#integration-tests-for-data-structure-peer-to-peer-simulation)
+1. [Integration tests for socket - network peer to peer simulation](#integration-tests-for-socket---network-peer-to-peer-simulation)
    
 
 ## Running jDHTUQ
@@ -127,7 +130,7 @@ These integrations tests require the following setup in your machine:
 
 To run these integration tests you should do the following:
 * Clone the repository
-* Run `gradlew :it:socket-it:ittest` with the same use you can access docker process
+* Run `gradlew :it:socket-it:ittest`. You must execute the tests with a user with rights to access Docker process locally
 
 You can find the features - gherkin scenarios [here](https://github.com/estigma88/jdhtuq/tree/master/it/socket-it/src/ittest/resources/features)
 
