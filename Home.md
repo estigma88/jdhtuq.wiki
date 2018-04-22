@@ -21,7 +21,7 @@ resources management.
 
 # Index
 1. [Running jDHTUQ](#running-jdhtuq)
-1. [Peer to Peer simulation interface](#peer-to-peer-simulation-interface)
+1. [Peer to peer simulation interface](#peer-to-peer-simulation-interface)
    1. [Routing and storage](#routing-and-storage)
    1. [Specifing length key](#specifing-length-key)
    1. [Creating nodes](#creating-nodes)
@@ -37,7 +37,7 @@ You can download any of the versions and run with a double click or with java - 
 
 The node created will save the resouces in the build/dhash path.
 
-## Peer to Peer simulation interface
+## Peer to peer simulation interface
 The data structure GUI is composed by two main components, routing and storage, and hashing utilities.
 
 ### Routing and storage
