@@ -19,6 +19,19 @@ Storage services api and lookup services api defines all services necessary for 
 Chord layer is an implementation of overlay network and exposes all services from lookup services api. DHash layer is an implementation of resources management and exposes all services from storage services api. This is made to be loosely coupled. For example, it is possible to implement any overlay network that implements the lookup services api and use the same layer of
 resources management.
 
+# Index
+1. [Running jDHTUQ](#running-jdhtuq)
+1. [Peer to Peer simulation interface](#peer-to-peer-simulation-interface)
+   1. [Routing and storage](#routing-and-storage)
+   1. [Specifing length key](#specifing-length-key)
+   1. [Creating nodes](#creating-nodes)
+   1. [Deleting nodes](#deleting-nodes)
+   1. [Putting resources](#putting-resources)
+   1. [Getting resources](#getting-resources)
+   1. [Hashing utilities](#hashing-utilities)
+1. [Peer to peer standalone network interface](#peer-to-peer-standalone-network-interface)
+   
+
 ## Running jDHTUQ
 You can download any of the versions and run with a double click or with java - jar
 
