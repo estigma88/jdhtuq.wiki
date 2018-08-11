@@ -115,9 +115,16 @@ This works in the same way as data structure GUI. The only difference is the exi
 
 ## Integration tests
 We created some integration tests using Cucumber to demonstrate the behavior of the network in a real close scenario.
+The machine where we tested those had the following specifications:
+* Memory: 15,6 GiB
+* Processor: Intel® Core™ i7-7500U CPU @ 2.70GHz × 4
+* SO: Ubuntu 16.04.5 LTS 64-bit
+* Disk: 387,9 GB
 ### Integration tests for data structure peer to peer simulation
-To run these integration tests you should do the following:
+To run these integration tests you should do the following (the whole features is going to be run)(10:50 minutes):
 * Clone the repository
+* Run `gradlew :it:data-structure-it:clean`
+* Run `gradlew :it:data-structure-it:build`
 * Run `gradlew :it:data-structure-it:ittest`
 
 You can find the features - gherkin scenarios [here](https://github.com/estigma88/jdhtuq/tree/master/it/data-structure-it/src/ittest/resources/features)
@@ -129,7 +136,19 @@ These integrations tests require the following setup in your machine:
 
 To run these integration tests you should do the following:
 * Clone the repository
-* Run `gradlew :it:socket-it:ittest`. You must execute the tests with a user with rights to access Docker process locally
+* There are seven features to run, you must run one at the time:
+  * ring-creation.feature (2:20 minutes)
+  * puts.feature (2:20 minutes)
+  * gets.feature (2:20 minutes)
+  * new-node.feature (4:40 minutes)
+  * offline-node.feature (4:20 minutes)
+  * leave-node.feature (2:30 minutes)
+  * leave-all-nodes.feature (5:30 minutes)
+
+* **You must execute the following commands with a user with rights to access Docker process locally**
+* Run `gradlew :it:socket-it:clean`
+* Run `gradlew :it:socket-it:build`
+* Run `gradlew -Dcucumber.options="classpath:features/{featureName}.feature --plugin pretty"  :it:socket-it:ittest`, where {featureName} is the name of the feature you want to run, for instance 'gets'
 
 You can find the features - gherkin scenarios [here](https://github.com/estigma88/jdhtuq/tree/master/it/socket-it/src/ittest/resources/features)
 
