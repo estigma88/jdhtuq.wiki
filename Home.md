@@ -30,6 +30,8 @@ resources management.
    1. [Getting resources](#getting-resources)
    1. [Hashing utilities](#hashing-utilities)
 1. [Peer to peer standalone network interface](#peer-to-peer-standalone-network-interface)
+1. [Using layers as dependencies](#using-layers-as-dependencies)
+   1. [Gradle example](#gradle-example)
 1. [Integration tests](#integration-tests)
    1. [Integration tests for data structure peer to peer simulation](#integration-tests-for-data-structure-peer-to-peer-simulation)
    1. [Integration tests for socket - network peer to peer simulation](#integration-tests-for-socket---network-peer-to-peer-simulation)
@@ -112,6 +114,19 @@ This works in the same way as data structure GUI. The only difference is the exi
 **Note**: You MUST used the exit button when you wants that the node exit correctly.
 
 ![](imgs/20180418-220845.png)
+
+## Using layers as dependencies
+Add the following dependencies to your project to use Chord, DHash and Communication layers in your own project.
+
+**Note**: This dependencies are Spring Boot Starters, so, your project must use Spring Boot
+
+### Gradle example 
+
+- Chord: `compile group: 'com.github.estigma88', name: 'jdhtuq-chord-spring-boot-starter', version: '2.0.0'`
+- DHash: `compile group: 'com.github.estigma88', name: 'jdhtuq-dhash-spring-boot-starter', version: '2.0.0'`
+- Communication: Use one of the following implementations
+    - Data Structure: `compile group: 'com.github.estigma88', name: 'jdhtuq-data-structure-communication-spring-boot-starter', version: '2.0.0'`
+    - Sockets: `compile group: 'com.github.estigma88', name: 'jdhtuq-socket-communication-spring-boot-starter', version: '2.0.0'`
 
 ## Integration tests
 We created some integration tests using Cucumber to demonstrate the behavior of the network in a real close scenario.
