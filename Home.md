@@ -126,7 +126,7 @@ Add the following dependencies to your project to use Chord, DHash and Communica
 - DHash: `compile group: 'com.github.estigma88', name: 'jdhtuq-dhash-spring-boot-starter', version: '2.0.1'`
 - Communication: Use one of the following implementations
     - Data Structure: `compile group: 'com.github.estigma88', name: 'jdhtuq-data-structure-communication-spring-boot-starter', version: '2.0.0'`
-    - Sockets: `compile group: 'com.github.estigma88', name: 'jdhtuq-socket-communication-spring-boot-starter', version: '2.0.0'`
+    - Sockets: `compile group: 'com.github.estigma88', name: 'jdhtuq-socket-communication-spring-boot-starter', version: '2.1.0'`
 
 ## Integration tests
 We created some integration tests using Cucumber to demonstrate the behavior of the network in a real close scenario.
