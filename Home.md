@@ -20,6 +20,7 @@ Chord layer is an implementation of overlay network and exposes all services fro
 resources management.
 
 # Index
+1. [Download jDHTUQ](#download-jdhtuq)
 1. [Running jDHTUQ](#running-jdhtuq)
 1. [Peer to peer simulation interface](#peer-to-peer-simulation-interface)
    1. [Routing and storage](#routing-and-storage)
@@ -36,6 +37,8 @@ resources management.
    1. [Integration tests for data structure peer to peer simulation](#integration-tests-for-data-structure-peer-to-peer-simulation)
    1. [Integration tests for socket - network peer to peer simulation](#integration-tests-for-socket---network-peer-to-peer-simulation)
    
+## Download jDHTUQ
+[![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/latest/desktop-structure-gui-2.0.2.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/v2.0.4/desktop-structure-gui-2.0.2.jar)     [![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/latest/desktop-network-gui-2.0.4.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/v2.0.4/desktop-network-gui-2.0.4.jar)
 
 ## Running jDHTUQ
 You can download any of the versions and run with a double click or with `java -jar` command
