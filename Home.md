@@ -32,7 +32,6 @@ resources management.
    1. [Hashing utilities](#hashing-utilities)
 1. [Peer to peer standalone network interface](#peer-to-peer-standalone-network-interface)
 1. [Using layers as dependencies](#using-layers-as-dependencies)
-   1. [Gradle example](#gradle-example)
 1. [Integration tests](#integration-tests)
    1. [Integration tests for data structure peer to peer simulation](#integration-tests-for-data-structure-peer-to-peer-simulation)
    1. [Integration tests for socket - network peer to peer simulation](#integration-tests-for-socket---network-peer-to-peer-simulation)
