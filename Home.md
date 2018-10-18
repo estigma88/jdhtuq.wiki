@@ -31,13 +31,14 @@ resources management.
    1. [Getting resources](#getting-resources)
    1. [Hashing utilities](#hashing-utilities)
 1. [Peer to peer standalone network interface](#peer-to-peer-standalone-network-interface)
+1. [Peer to peer standalone network](#peer-to-peer-standalone-network)
 1. [Using layers as dependencies](#using-layers-as-dependencies)
 1. [Integration tests](#integration-tests)
    1. [Integration tests for data structure peer to peer simulation](#integration-tests-for-data-structure-peer-to-peer-simulation)
    1. [Integration tests for socket - network peer to peer simulation](#integration-tests-for-socket---network-peer-to-peer-simulation)
    
 ## Download jDHTUQ
-[![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/desktop-structure-gui-v2.0.3/desktop-structure-gui-2.0.3.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/desktop-structure-gui-v2.0.3/desktop-structure-gui-2.0.3.jar)     [![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/desktop-network-gui-v2.0.5/desktop-network-gui-2.0.5.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/desktop-network-gui-v2.0.5/desktop-network-gui-2.0.5.jar)     [![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/standalone-network-v2.0.5/standalone-network-2.0.5.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/standalone-network-v2.0.5/standalone-network-2.0.5.jar)
+[![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/desktop-structure-gui-v2.0.4/desktop-structure-gui-2.0.4.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/desktop-structure-gui-v2.0.4/desktop-structure-gui-2.0.4.jar)     [![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/desktop-network-gui-v2.0.6/desktop-network-gui-2.0.6.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/desktop-network-gui-v2.0.6/desktop-network-gui-2.0.6.jar)     [![Github Releases (by Asset)](https://img.shields.io/github/downloads/estigma88/jdhtuq/standalone-network-v2.0.6/standalone-network-2.0.6.jar.svg)](https://github.com/estigma88/jdhtuq/releases/download/standalone-network-v2.0.6/standalone-network-2.0.6.jar)
 
 ## Running jDHTUQ
 You can download any of the versions and run with a double click or with `java -jar` command
@@ -111,11 +112,32 @@ You can generate hashing in 3 ways:
 
 ## Peer to peer standalone network interface
 
-This works in the same way as data structure GUI. The only difference is the exit button, this button is used for exit the node correctly. Besides, this uses the local machine name to create the p2p node. You cannot start more than one standalone network node by machine (you will get network ports conflics)
+This works in the same way as data structure GUI. The only difference is the exit button, this button is used for exit the node correctly. Besides, this uses the local machine name to create the p2p node. You cannot start more than one standalone network node by machine (you will get network ports conflicts)
 
 **Note**: You MUST used the exit button when you wants that the node exit correctly.
 
 ![](imgs/20180418-220845.png)
+
+You can send the following properties for specific configuration:
+
+| Property        | Description           | Default |
+| ------------- |:-------------:|:-------------:|
+| ui-network.node-name | Defines the node name to use to create the p2p node. If this property is not defined, the application is going to try to find a suitable ip as node name | - |
+| logging.level.co.edu.uniquindio.dhash.resource.LogProgressStatus  | Log level for transferring. In DEBUG, you can see the whole process of Get and Put      | INFO |
+
+Those properties can be sent by -D or -- arguments in boot up, for instance, `java -jar <jarname>.jar --standalone-network.node-name=10.2.1.5`
+
+## Peer to peer standalone network
+This is a standalone network without graphic interface. This uses the local machine name to create the p2p node. You cannot start more than one standalone network node by machine (you will get network ports conflicts).
+
+You can send the following properties for specific configuration:
+
+| Property        | Description           | Default |
+| ------------- |:-------------:|:-------------:|
+| standalone-network.node-name | Defines the node name to use to create the p2p node. If this property is not defined, the application is going to try to find a suitable ip as node name | - |
+| logging.level.co.edu.uniquindio.dhash.resource.LogProgressStatus  | Log level for transferring. In DEBUG, you can see the whole process of Get and Put      | INFO |
+
+Those properties can be sent by -D or -- arguments in boot up, for instance, `java -jar <jarname>.jar --standalone-network.node-name=10.2.1.5`
 
 ## Using layers as dependencies
 Add the following dependencies to your project to use Chord, DHash and Communication layers in your own project.
